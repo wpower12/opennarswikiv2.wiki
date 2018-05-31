@@ -1,4 +1,3 @@
-> ###Perception In NARS  
 > How to do perception in NARS
 
 ***

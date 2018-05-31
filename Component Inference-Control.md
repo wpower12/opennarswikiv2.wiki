@@ -1,4 +1,3 @@
-> ### InferenceControl 
 > The control aspect of NARS.  
 
 ***

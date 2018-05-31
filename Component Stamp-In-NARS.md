@@ -1,4 +1,3 @@
-> ### Stamp In NARS 
 > The design and function of Stamp in NARS.
 
 ***

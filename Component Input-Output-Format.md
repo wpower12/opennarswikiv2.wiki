@@ -1,4 +1,3 @@
-> ### InputOutputFormat  
 > The input/output format of the system 
 
 ***

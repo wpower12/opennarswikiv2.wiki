@@ -1,4 +1,3 @@
-> # Following a Task Through Inference
 > Understanding the processing of tasks within the inference engine.
 
 This document will walk through the code that implements the inference engine of the NARS theory in OpenNARS. The inference engine is one of the three core components of an agent, along with Memory and Control. Its job is to take in statements and beliefs, and process them in combination with the current memory, in order to produce new, derived tasks and beliefs. This process is guided by the logical rules provided to the system. TODO-DISCUSSTHERULESSYSTEM

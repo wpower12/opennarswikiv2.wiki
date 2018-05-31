@@ -1,4 +1,3 @@
-> # Tour - Plugin System
 > A high-level overview of the plugin system.
 
 The major elements of the NARS are implemented in a modularized way. The control, inference engine, and interface components all interact through the plugin system by registering to, responding to, and emitting events. The plugin system allows additional functionality to be quickly added to the system. These plugins can be enabled or disabled at runtime, to allow users to cater the agent to their specific needs. This document will walk through the relevant parts of the code base, illustrating how the plugin system works. 

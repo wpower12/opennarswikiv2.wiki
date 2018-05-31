@@ -55,6 +55,6 @@ In addition, the following online materials cover the theory behind NARS, as wel
 
 To test the current implementation, download the [most recent version](https://drive.google.com/a/temple.edu/folderview?id=0B8Z4Yige07tBUk5LSUtxSGY0eVk&usp=sharing#), then try the working examples in the ZIP file. These examples are explained in [Single Step Testing Cases](https://github.com/opennars/opennars/wiki/Single-Step-Testing-Cases) and [Multi-Step Examples](https://github.com/opennars/opennars/wiki/MultiStep-Examples).
 
-[narsbox]: img/nars_box.svg
-[control]: img/control_overview.svg
-[memory]:  img/memory_overview.svg 
+[narsbox]: nars_box.svg
+[control]: control_overview.svg
+[memory]:  memory_overview.svg 
