@@ -35,11 +35,11 @@ At the current time, the most comprehensive description of NARS are the books [R
 
 Beginners may be interested in the following documents. First, a collection of 'Tours' describing core components of the system and their implementation. 
 
-* [Plugin System](PluginSystem.md)
+* [Plugin System](tour_PluginSystem.md)
 
-* [Following A Statement](FollowStatement.md)
+* [Following A Statement](tour_TaskDuringInference.md)
 
-* [Interacting with a GUI](GUIs.md)
+* [Interacting with a GUI](tut_GUIs.md)
 
 In addition, the following online materials cover the theory behind NARS, as well as some more in depth descriptions of the control logic.
 
@@ -55,6 +55,6 @@ In addition, the following online materials cover the theory behind NARS, as wel
 
 To test the current implementation, download the [most recent version](https://drive.google.com/a/temple.edu/folderview?id=0B8Z4Yige07tBUk5LSUtxSGY0eVk&usp=sharing#), then try the working examples in the ZIP file. These examples are explained in [Single Step Testing Cases](https://github.com/opennars/opennars/wiki/Single-Step-Testing-Cases) and [Multi-Step Examples](https://github.com/opennars/opennars/wiki/MultiStep-Examples).
 
-[narsbox]: ../img/nars_box.svg
-[control]: ../img/control_overview.svg
-[memory]: ../img/memory_overview.svg 
+[narsbox]: img/nars_box.svg
+[control]: img/control_overview.svg
+[memory]:  img/memory_overview.svg 
