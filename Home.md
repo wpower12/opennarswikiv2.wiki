@@ -18,7 +18,7 @@ The current stable versions of the system are available for [download](https://d
 |[ProjectStatus](Project-Status.md)|The current status and the plan for the near future of the project.|
 |[FAQ](FAQ.md)|Theory & Software FAQ|
 |**Tours**| |
-|[Overview](tour_Overview.md)|A high-level overview of this NARS implementation.|
+|[Overview](tour_Overview)|A high-level overview of this NARS implementation.|
 |[Plugin System](tour_PluginSystem.md)|A high-level overview of the plugin system.|
 |**Component Descriptions**| |
 |[InferenceControl](comp_Inference-Control.md)|The control aspect of NARS.|
